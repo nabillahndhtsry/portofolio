@@ -1,0 +1,45 @@
+FROM composer:2 AS vendor
+WORKDIR /app
+COPY composer.json composer.lock ./
+RUN composer install \
+    --no-dev \
+    --no-interaction \
+    --no-progress \
+    --prefer-dist \
+    --optimize-autoloader \
+    --no-scripts
+
+FROM dunglas/frankenphp:1-php8.3-bookworm AS runtime
+
+RUN cp "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini" \
+    && install-php-extensions intl zip bcmath opcache
+
+WORKDIR /app
+
+COPY . /app
+COPY --from=vendor /app/vendor /app/vendor
+COPY Caddyfile /etc/caddy/Caddyfile
+
+RUN mkdir -p storage/framework/views storage/framework/cache storage/framework/sessions storage/logs bootstrap/cache \
+    && chmod -R 775 storage bootstrap/cache \
+    && APP_KEY=base64:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA= php artisan package:discover --ansi
+
+ENV PORT=80 \
+    APP_NAME="Nabillah Indah Tsuraya - Portfolio" \
+    APP_ENV=production \
+    APP_DEBUG=false \
+    APP_CONFIG_CACHE=/tmp/config.php \
+    APP_EVENTS_CACHE=/tmp/events.php \
+    APP_PACKAGES_CACHE=/tmp/packages.php \
+    APP_ROUTES_CACHE=/tmp/routes.php \
+    APP_SERVICES_CACHE=/tmp/services.php \
+    VIEW_COMPILED_PATH=/tmp/views \
+    CACHE_STORE=array \
+    SESSION_DRIVER=cookie \
+    QUEUE_CONNECTION=sync \
+    LOG_CHANNEL=stderr \
+    VERCEL=1
+
+EXPOSE 80
+
+CMD ["sh", "-c", "mkdir -p /tmp/views /tmp/storage/framework/views /tmp/storage/framework/cache /tmp/storage/framework/sessions /tmp/storage/logs && if [ -z \"$APP_KEY\" ]; then export APP_KEY=\"base64:$(php -r 'echo base64_encode(random_bytes(32));')\"; fi && frankenphp run --config /etc/caddy/Caddyfile"]
