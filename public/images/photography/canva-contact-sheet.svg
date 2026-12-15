@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <rect width="900" height="1200" fill="#FAF9F7"/>
+  <rect x="40" y="40" width="820" height="1120" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+
+  <text x="80" y="106" fill="#111111" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="1.5">NABILLAH INDAH TSURAYA</text>
+  <text x="820" y="106" fill="#111111" font-family="Inter, sans-serif" font-size="17" font-weight="600" text-anchor="end">2024 – 2026</text>
+
+  <text x="80" y="218" fill="#B91C1C" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-3">CURATED WORK</text>
+  <text x="80" y="266" fill="#595959" font-family="Georgia, serif" font-style="italic" font-size="28">Documentary, Graduation &amp; Wedding Deck</text>
+
+  <!-- 3 Stacked Editorial Rows fitting 3:4 cleanly -->
+  <rect x="80" y="320" width="740" height="236" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+  <rect x="80" y="320" width="250" height="236" fill="#111111"/>
+  <text x="108" y="376" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="14" letter-spacing="1.4">SERIES 01</text>
+  <text x="108" y="432" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="28" font-weight="700">DOCUMEN-</text>
+  <text x="108" y="466" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="28" font-weight="700">TARY</text>
+  <text x="108" y="514" fill="#F4A3C4" font-family="Georgia, serif" font-style="italic" font-size="19">2024 – 2025</text>
+  <text x="364" y="384" fill="#111111" font-family="Inter, sans-serif" font-size="20" font-weight="600">Campus &amp; Event Coverage</text>
+  <text x="364" y="424" fill="#595959" font-family="Inter, sans-serif" font-size="17">• HIMIFDA, UPC &amp; Engineering Faculty</text>
+  <text x="364" y="458" fill="#595959" font-family="Inter, sans-serif" font-size="17">• Japanese Tea Ceremony &amp; Seminar</text>
+  <text x="364" y="492" fill="#595959" font-family="Inter, sans-serif" font-size="17">• Lightbox Studio &amp; Martial Arts</text>
+
+  <rect x="80" y="586" width="740" height="236" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+  <rect x="80" y="586" width="250" height="236" fill="#1D2B1F"/>
+  <text x="108" y="642" fill="#CFE4D2" font-family="Inter, sans-serif" font-size="14" letter-spacing="1.4">SERIES 02</text>
+  <text x="108" y="706" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="30" font-weight="700">GRADUATION</text>
+  <text x="108" y="758" fill="#F6D37B" font-family="Georgia, serif" font-style="italic" font-size="19">2025</text>
+  <text x="364" y="650" fill="#111111" font-family="Inter, sans-serif" font-size="20" font-weight="600">Outdoor Golden-Hour Portraits</text>
+  <text x="364" y="690" fill="#595959" font-family="Inter, sans-serif" font-size="17">• Sunlit Park &amp; Carved Courtyard</text>
+  <text x="364" y="724" fill="#595959" font-family="Inter, sans-serif" font-size="17">• Night Flash &amp; Light-Painting</text>
+  <text x="364" y="758" fill="#595959" font-family="Inter, sans-serif" font-size="17">• Family Portraits &amp; Cap Toss</text>
+
+  <rect x="80" y="852" width="740" height="236" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+  <rect x="80" y="852" width="250" height="236" fill="#232323"/>
+  <text x="108" y="908" fill="#D1D5DB" font-family="Inter, sans-serif" font-size="14" letter-spacing="1.4">SERIES 03</text>
+  <text x="108" y="972" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="34" font-weight="700">WEDDING</text>
+  <text x="108" y="1024" fill="#F4A3C4" font-family="Georgia, serif" font-style="italic" font-size="19">2026</text>
+  <text x="364" y="916" fill="#111111" font-family="Inter, sans-serif" font-size="20" font-weight="600">Ceremony &amp; Reception Stories</text>
+  <text x="364" y="956" fill="#595959" font-family="Inter, sans-serif" font-size="17">• Akad Nikah &amp; Ring Exchange</text>
+  <text x="364" y="990" fill="#595959" font-family="Inter, sans-serif" font-size="17">• Shutter-Drag &amp; Monochrome Steps</text>
+  <text x="364" y="1024" fill="#595959" font-family="Inter, sans-serif" font-size="17">• Interactive 12-Slide Canva Deck</text>
+
+  <text x="80" y="1132" fill="#111111" font-family="Inter, sans-serif" font-size="16" font-weight="600">@nabillahtsry · Photoshop / Lightroom · Canva</text>
+  <text x="820" y="1132" fill="#B91C1C" font-family="Inter, sans-serif" font-size="16" font-weight="600" text-anchor="end">PLATE 04</text>
+</svg>

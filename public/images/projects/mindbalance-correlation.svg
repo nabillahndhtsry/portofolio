@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <rect width="1200" height="760" fill="#FFFFFF"/>
+  <rect x="44" y="44" width="1112" height="672" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="86" y="106" fill="#111111" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.6">Correlation of Stress &amp; Anxiety</text>
+  <text x="86" y="138" fill="#595959" font-family="Inter, sans-serif" font-size="15">MindBalance Exploratory Background · Positive correlation across stress scale (1–10) &amp; multi-factor signals</text>
+
+  <!-- Plot Box -->
+  <rect x="86" y="176" width="1028" height="476" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <line x1="158" y1="226" x2="1074" y2="226" stroke="#E5E7EB"/>
+  <line x1="158" y1="306" x2="1074" y2="306" stroke="#E5E7EB"/>
+  <line x1="158" y1="386" x2="1074" y2="386" stroke="#E5E7EB"/>
+  <line x1="158" y1="466" x2="1074" y2="466" stroke="#E5E7EB"/>
+  <line x1="158" y1="546" x2="1074" y2="546" stroke="#E5E7EB"/>
+  <line x1="158" y1="596" x2="1074" y2="596" stroke="#111111" stroke-width="1.5"/>
+
+  <!-- Y Axis Labels -->
+  <g font-family="Inter, sans-serif" font-size="13" fill="#4B5563" text-anchor="end">
+    <text x="142" y="231">10</text>
+    <text x="142" y="311">8</text>
+    <text x="142" y="391">6</text>
+    <text x="142" y="471">4</text>
+    <text x="142" y="551">2</text>
+  </g>
+  <text x="110" y="410" fill="#374151" font-family="Inter, sans-serif" font-size="14" font-weight="600" transform="rotate(-90 110 410)" text-anchor="middle">Anxiety Level (1–10)</text>
+
+  <!-- 10 Boxplots matching slide 2 -->
+  <!-- Stress 1 -->
+  <line x1="205" y1="426" x2="205" y2="586" stroke="#1F2937" stroke-width="1.5"/><rect x="180" y="506" width="50" height="80" fill="#48295E" stroke="#1F2937"/><line x1="180" y1="546" x2="230" y2="546" stroke="#FFFFFF" stroke-width="2"/><text x="205" y="624" fill="#111" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">1</text>
+  <!-- Stress 2 -->
+  <line x1="295" y1="386" x2="295" y2="586" stroke="#1F2937" stroke-width="1.5"/><rect x="270" y="506" width="50" height="80" fill="#464572" stroke="#1F2937"/><line x1="270" y1="546" x2="320" y2="546" stroke="#FFFFFF" stroke-width="2"/><text x="295" y="624" fill="#111" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">2</text>
+  <!-- Stress 3 -->
+  <line x1="385" y1="466" x2="385" y2="586" stroke="#1F2937" stroke-width="1.5"/><rect x="360" y="506" width="50" height="40" fill="#3C5E7B" stroke="#1F2937"/><line x1="360" y1="526" x2="410" y2="526" stroke="#FFFFFF" stroke-width="2"/><text x="385" y="624" fill="#111" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">3</text>
+  <!-- Stress 4 -->
+  <line x1="475" y1="386" x2="475" y2="586" stroke="#1F2937" stroke-width="1.5"/><rect x="450" y="466" width="50" height="80" fill="#347582" stroke="#1F2937"/><line x1="450" y1="506" x2="500" y2="506" stroke="#FFFFFF" stroke-width="2"/><text x="475" y="624" fill="#111" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">4</text>
+  <!-- Stress 5 -->
+  <line x1="565" y1="346" x2="565" y2="586" stroke="#1F2937" stroke-width="1.5"/><rect x="540" y="466" width="50" height="80" fill="#2B8983" stroke="#1F2937"/><line x1="540" y1="506" x2="590" y2="506" stroke="#FFFFFF" stroke-width="2"/><text x="565" y="624" fill="#111" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">5</text>
+  <!-- Stress 6 -->
+  <line x1="655" y1="386" x2="655" y2="546" stroke="#1F2937" stroke-width="1.5"/><rect x="630" y="466" width="50" height="40" fill="#2A9A7D" stroke="#1F2937"/><line x1="630" y1="486" x2="680" y2="486" stroke="#FFFFFF" stroke-width="2"/><text x="655" y="624" fill="#111" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">6</text>
+  <!-- Stress 7 -->
+  <line x1="745" y1="346" x2="745" y2="586" stroke="#1F2937" stroke-width="1.5"/><rect x="720" y="426" width="50" height="80" fill="#3AAD6F" stroke="#1F2937"/><line x1="720" y1="466" x2="770" y2="466" stroke="#FFFFFF" stroke-width="2"/><text x="745" y="624" fill="#111" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">7</text>
+  <!-- Stress 8 -->
+  <line x1="835" y1="266" x2="835" y2="586" stroke="#1F2937" stroke-width="1.5"/><rect x="810" y="346" width="50" height="120" fill="#57BC5B" stroke="#1F2937"/><line x1="810" y1="426" x2="860" y2="426" stroke="#1F2937" stroke-width="2"/><text x="835" y="624" fill="#111" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">8</text>
+  <!-- Stress 9 -->
+  <line x1="925" y1="226" x2="925" y2="586" stroke="#1F2937" stroke-width="1.5"/><rect x="900" y="306" width="50" height="160" fill="#7ECC4B" stroke="#1F2937"/><line x1="900" y1="426" x2="950" y2="426" stroke="#1F2937" stroke-width="2"/><text x="925" y="624" fill="#111" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">9</text>
+  <!-- Stress 10 -->
+  <line x1="1015" y1="226" x2="1015" y2="586" stroke="#1F2937" stroke-width="1.5"/><rect x="990" y="306" width="50" height="160" fill="#ADD63E" stroke="#1F2937"/><line x1="990" y1="426" x2="1040" y2="426" stroke="#1F2937" stroke-width="2"/><text x="1015" y="624" fill="#111" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">10</text>
+
+  <text x="610" y="644" fill="#374151" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Stress Level (1–10)</text>
+  <text x="86" y="688" fill="#595959" font-family="Inter, sans-serif" font-size="14">Key Co-Predictors: Sleep Quality · Physical Activity · Caffeine Intake · Family History</text>
+</svg>

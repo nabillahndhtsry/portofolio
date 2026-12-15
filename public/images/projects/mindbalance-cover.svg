@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <defs>
+    <linearGradient id="mbCoverBg" x1="0" y1="0" x2="900" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B131E"/>
+      <stop offset="100%" stop-color="#102530"/>
+    </linearGradient>
+    <radialGradient id="mbCoverGlow" cx="55%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#2AD3AF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B131E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#mbCoverBg)"/>
+  <rect width="900" height="1200" fill="url(#mbCoverGlow)"/>
+  <rect x="40" y="40" width="820" height="1120" stroke="#1E3346" stroke-width="1.5"/>
+
+  <text x="80" y="106" fill="#2AD3AF" font-family="Inter, sans-serif" font-size="18" font-weight="600" letter-spacing="2">CAPSTONE · CC26-PRU471</text>
+  <text x="820" y="106" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="18" font-weight="600" text-anchor="end">TENSORFLOW</text>
+
+  <text x="80" y="206" fill="#FFFFFF" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">MindBalance</text>
+  <text x="80" y="264" fill="#B5CADB" font-family="Georgia, serif" font-style="italic" font-size="34">Calmer Decisions, Clearer Picture</text>
+
+  <!-- Central Radar Specimen -->
+  <rect x="80" y="318" width="740" height="510" rx="14" fill="#101C28" stroke="#22374B"/>
+  <text x="118" y="368" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="22" font-weight="600">Wellness Factor Balance &amp; AI Confidence</text>
+  <text x="118" y="398" fill="#8CA0B5" font-family="Inter, sans-serif" font-size="15">Explainable risk classification across 6 protective dimensions</text>
+
+  <g transform="translate(450, 608)" stroke="#243B50" stroke-width="1.4">
+    <polygon points="0,-165 143,-82.5 143,82.5 0,165 -143,82.5 -143,-82.5" fill="none"/>
+    <polygon points="0,-115 99.6,-57.5 99.6,57.5 0,115 -99.6,57.5 -99.6,-57.5" fill="none"/>
+    <polygon points="0,-65 56.3,-32.5 56.3,32.5 0,65 -56.3,32.5 -56.3,-32.5" fill="none"/>
+    <line x1="0" y1="-165" x2="0" y2="165"/>
+    <line x1="-143" y1="-82.5" x2="143" y2="82.5"/>
+    <line x1="-143" y1="82.5" x2="143" y2="-82.5"/>
+    <polygon points="0,-124 114,-44 78,108 -64,118 -122,32 -88,-98" fill="#2AD3AF" fill-opacity="0.22" stroke="#2AD3AF" stroke-width="3"/>
+    <circle cx="0" cy="-124" r="5" fill="#2AD3AF"/>
+    <circle cx="114" cy="-44" r="5" fill="#2AD3AF"/>
+    <circle cx="78" cy="108" r="5" fill="#2AD3AF"/>
+    <circle cx="-64" cy="118" r="5" fill="#2AD3AF"/>
+    <circle cx="-122" cy="32" r="5" fill="#2AD3AF"/>
+    <circle cx="-88" cy="-98" r="5" fill="#2AD3AF"/>
+  </g>
+  <text x="450" y="426" fill="#CFE1F0" font-family="Inter, sans-serif" font-size="14" text-anchor="middle">Mind Balance</text>
+  <text x="615" y="528" fill="#CFE1F0" font-family="Inter, sans-serif" font-size="14">Recovery</text>
+  <text x="615" y="702" fill="#CFE1F0" font-family="Inter, sans-serif" font-size="14">Low Stress</text>
+  <text x="450" y="798" fill="#CFE1F0" font-family="Inter, sans-serif" font-size="14" text-anchor="middle">Activity</text>
+  <text x="200" y="702" fill="#CFE1F0" font-family="Inter, sans-serif" font-size="14">Sleep 61%</text>
+  <text x="195" y="528" fill="#CFE1F0" font-family="Inter, sans-serif" font-size="14">Diet Quality</text>
+
+  <!-- 3 KPI Cards -->
+  <rect x="80" y="866" width="234" height="175" rx="10" fill="#111D29" stroke="#22374B"/>
+  <text x="106" y="910" fill="#2AD3AF" font-family="Inter, sans-serif" font-size="13" font-weight="600">SURVEY RECORDS</text>
+  <text x="106" y="972" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="42" font-weight="700">11,000</text>
+  <text x="106" y="1012" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="14">Anonymized Rows</text>
+
+  <rect x="333" y="866" width="234" height="175" rx="10" fill="#111D29" stroke="#22374B"/>
+  <text x="359" y="910" fill="#2AD3AF" font-family="Inter, sans-serif" font-size="13" font-weight="600">INPUT FEATURES</text>
+  <text x="359" y="972" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="42" font-weight="700">21</text>
+  <text x="359" y="1012" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="14">18 + 3 Engineered</text>
+
+  <rect x="586" y="866" width="234" height="175" rx="10" fill="#111D29" stroke="#22374B"/>
+  <text x="612" y="910" fill="#F2C97D" font-family="Inter, sans-serif" font-size="13" font-weight="600">TEST ACCURACY</text>
+  <text x="612" y="972" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="42" font-weight="700">75.7%</text>
+  <text x="612" y="1012" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="14">WeightedCombinedLoss</text>
+
+  <text x="80" y="1116" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="16">TensorFlow · Keras · TensorBoard · Streamlit</text>
+  <text x="820" y="1116" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="16" font-weight="600" text-anchor="end">PLATE 02</text>
+</svg>

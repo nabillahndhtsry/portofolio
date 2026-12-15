@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <rect width="900" height="1200" fill="#121417"/>
+  <rect x="40" y="40" width="820" height="1120" fill="#16191D" stroke="#2B3038" stroke-width="1.5"/>
+
+  <text x="80" y="106" fill="#8E96A4" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2">DATA SCIENCE · 01</text>
+  <text x="820" y="106" fill="#8E96A4" font-family="Inter, sans-serif" font-size="18" font-weight="600" text-anchor="end">STREAMLIT</text>
+
+  <text x="80" y="198" fill="#FFFFFF" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="600" letter-spacing="-1.8">E-Commerce</text>
+  <text x="80" y="258" fill="#FFFFFF" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="600" letter-spacing="-1.8">Performance</text>
+  <text x="80" y="314" fill="#9FD3C7" font-family="Georgia, serif" font-style="italic" font-size="36">Olist Public Analysis</text>
+
+  <!-- Crisp Revenue Bar Preview -->
+  <rect x="80" y="366" width="740" height="470" fill="#FFFFFF"/>
+  <text x="112" y="416" fill="#111111" font-family="Inter, sans-serif" font-size="22" font-weight="600">Top Product Categories by Revenue</text>
+  <text x="112" y="446" fill="#6B7280" font-family="Inter, sans-serif" font-size="15">2016/09/04 – 2018/10/17 · Total Revenue (1e6)</text>
+
+  <g font-family="Inter, sans-serif" font-size="14" fill="#1F2937">
+    <text x="112" y="498">health_beauty</text><rect x="275" y="481" width="510" height="24" fill="#44275B"/>
+    <text x="112" y="538">watches_gifts</text><rect x="275" y="521" width="488" height="24" fill="#464471"/>
+    <text x="112" y="578">bed_bath_table</text><rect x="275" y="561" width="424" height="24" fill="#3D5E7E"/>
+    <text x="112" y="618">sports_leisure</text><rect x="275" y="601" width="398" height="24" fill="#367582"/>
+    <text x="112" y="658">computers_acc</text><rect x="275" y="641" width="370" height="24" fill="#2B8983"/>
+    <text x="112" y="698">furniture_decor</text><rect x="275" y="681" width="295" height="24" fill="#329B7B"/>
+    <text x="112" y="738">cool_stuff</text><rect x="275" y="721" width="258" height="24" fill="#4AB06C"/>
+    <text x="112" y="778">housewares</text><rect x="275" y="761" width="254" height="24" fill="#6AC05D"/>
+  </g>
+  <text x="785" y="818" fill="#6B7280" font-family="Inter, sans-serif" font-size="13" text-anchor="end">Peak: 1.26 × 10⁶</text>
+
+  <!-- KPI Footer Grid -->
+  <rect x="80" y="870" width="234" height="175" fill="#1E2228" stroke="#2D333D"/>
+  <text x="104" y="914" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="13" font-weight="600">TOP CATEGORY</text>
+  <text x="104" y="974" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="40" font-weight="700">1.26M</text>
+  <text x="104" y="1014" fill="#9FD3C7" font-family="Inter, sans-serif" font-size="14">health_beauty</text>
+
+  <rect x="333" y="870" width="234" height="175" fill="#1E2228" stroke="#2D333D"/>
+  <text x="357" y="914" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="13" font-weight="600">5.0★ REVIEWS</text>
+  <text x="357" y="974" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="40" font-weight="700">~63.5K</text>
+  <text x="357" y="1014" fill="#9FD3C7" font-family="Inter, sans-serif" font-size="14">Dominant Rating</text>
+
+  <rect x="586" y="870" width="234" height="175" fill="#1E2228" stroke="#2D333D"/>
+  <text x="610" y="914" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="13" font-weight="600">PEAK MONETARY</text>
+  <text x="610" y="974" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="40" font-weight="700">13,440</text>
+  <text x="610" y="1014" fill="#9FD3C7" font-family="Inter, sans-serif" font-size="14">RFM Segmentation</text>
+
+  <text x="80" y="1116" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="16">Python · Pandas · Seaborn · Streamlit</text>
+  <text x="820" y="1116" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="16" font-weight="600" text-anchor="end">PLATE 01</text>
+</svg>

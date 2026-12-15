@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111214"/>
+  <rect x="44" y="44" width="1112" height="812" fill="#181A1D" stroke="#2D3035" stroke-width="1.5"/>
+  <!-- Header -->
+  <text x="84" y="108" fill="#FFFFFF" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.8">Review Score Distribution &amp; RFM Customer Parameters</text>
+  <text x="84" y="142" fill="#9CA3AF" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="16">E-Commerce Public Dataset (Olist · 2016/09/04 – 2018/10/17) · Streamlit BI Export</text>
+
+  <!-- Left Panel: Review Score Bar Chart -->
+  <rect x="84" y="182" width="504" height="632" fill="#FFFFFF"/>
+  <text x="114" y="226" fill="#111111" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600">Review Score Distribution</text>
+  <text x="114" y="250" fill="#757575" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="13">Number of Orders per Rating Score (1.0 – 5.0)</text>
+
+  <!-- Gridlines -->
+  <line x1="158" y1="300" x2="548" y2="300" stroke="#E5E7EB" stroke-width="1"/>
+  <line x1="158" y1="382" x2="548" y2="382" stroke="#E5E7EB" stroke-width="1"/>
+  <line x1="158" y1="464" x2="548" y2="464" stroke="#E5E7EB" stroke-width="1"/>
+  <line x1="158" y1="546" x2="548" y2="546" stroke="#E5E7EB" stroke-width="1"/>
+  <line x1="158" y1="628" x2="548" y2="628" stroke="#E5E7EB" stroke-width="1"/>
+  <line x1="158" y1="710" x2="548" y2="710" stroke="#111111" stroke-width="1.5"/>
+
+  <text x="148" y="305" fill="#6B7280" font-family="Inter, sans-serif" font-size="12" text-anchor="end">60k</text>
+  <text x="148" y="387" fill="#6B7280" font-family="Inter, sans-serif" font-size="12" text-anchor="end">48k</text>
+  <text x="148" y="469" fill="#6B7280" font-family="Inter, sans-serif" font-size="12" text-anchor="end">36k</text>
+  <text x="148" y="551" fill="#6B7280" font-family="Inter, sans-serif" font-size="12" text-anchor="end">24k</text>
+  <text x="148" y="633" fill="#6B7280" font-family="Inter, sans-serif" font-size="12" text-anchor="end">12k</text>
+  <text x="148" y="714" fill="#6B7280" font-family="Inter, sans-serif" font-size="12" text-anchor="end">0</text>
+
+  <!-- Bars: 15k, 4k, 9.5k, 21.5k, 63.5k -->
+  <rect x="176" y="608" width="54" height="102" fill="#82B096"/>
+  <text x="203" y="598" fill="#374151" font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="middle">~15k</text>
+  <text x="203" y="736" fill="#111111" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">1.0</text>
+
+  <rect x="252" y="683" width="54" height="27" fill="#5F8D86"/>
+  <text x="279" y="673" fill="#374151" font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="middle">~4k</text>
+  <text x="279" y="736" fill="#111111" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2.0</text>
+
+  <rect x="328" y="645" width="54" height="65" fill="#467B84"/>
+  <text x="355" y="635" fill="#374151" font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="middle">~9.5k</text>
+  <text x="355" y="736" fill="#111111" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">3.0</text>
+
+  <rect x="404" y="563" width="54" height="147" fill="#34687E"/>
+  <text x="431" y="553" fill="#374151" font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="middle">~21.5k</text>
+  <text x="431" y="736" fill="#111111" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">4.0</text>
+
+  <rect x="480" y="278" width="54" height="432" fill="#2B4E72"/>
+  <text x="507" y="268" fill="#111111" font-family="Inter, sans-serif" font-size="13" font-weight="700" text-anchor="middle">~63.5k</text>
+  <text x="507" y="736" fill="#111111" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">5.0</text>
+
+  <text x="355" y="782" fill="#595959" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">Rating Score (Dominant Peak: 5.0 Stars)</text>
+
+  <!-- Right Panel: Top 10 RFM Data Table -->
+  <rect x="612" y="182" width="504" height="632" fill="#1F2227" stroke="#2D3035" stroke-width="1"/>
+  <text x="644" y="226" fill="#FFFFFF" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600">Detailed RFM Data (Top 10 Customers)</text>
+  <text x="644" y="250" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="13">Ranked by Monetary Spend · Live Dataframe Extract</text>
+
+  <!-- Table Header -->
+  <rect x="644" y="276" width="440" height="38" fill="#272B31"/>
+  <text x="660" y="300" fill="#9CA3AF" font-family="monospace" font-size="12" font-weight="700">customer_id (prefix)</text>
+  <text x="875" y="300" fill="#9CA3AF" font-family="monospace" font-size="12" font-weight="700">freq</text>
+  <text x="955" y="300" fill="#9CA3AF" font-family="monospace" font-size="12" font-weight="700">monetary</text>
+  <text x="1065" y="300" fill="#9CA3AF" font-family="monospace" font-size="12" font-weight="700" text-anchor="end">recency</text>
+
+  <!-- Table Rows (Exact extracted values) -->
+  <g font-family="monospace" font-size="13" fill="#E5E7EB">
+    <text x="660" y="346">1617b1357756262bfa56...</text><text x="885" y="346">1</text><text x="955" y="346" fill="#7FB8CC" font-weight="700">13,440.0</text><text x="1065" y="346" text-anchor="end">382d</text>
+    <line x1="644" y1="360" x2="1084" y2="360" stroke="#2D3035"/>
+    <text x="660" y="388">ec5b2ba62e5743423868...</text><text x="885" y="388">1</text><text x="955" y="388" fill="#7FB8CC">7,160.0</text><text x="1065" y="388" text-anchor="end">93d</text>
+    <line x1="644" y1="402" x2="1084" y2="402" stroke="#2D3035"/>
+    <text x="660" y="430">c6e2731c5b391845f680...</text><text x="885" y="430">1</text><text x="955" y="430" fill="#7FB8CC">6,735.0</text><text x="1065" y="430" text-anchor="end">610d</text>
+    <line x1="644" y1="444" x2="1084" y2="444" stroke="#2D3035"/>
+    <text x="660" y="472">f48d464a0baaea338cb2...</text><text x="885" y="472">1</text><text x="955" y="472" fill="#7FB8CC">6,729.0</text><text x="1065" y="472" text-anchor="end">83d</text>
+    <line x1="644" y1="486" x2="1084" y2="486" stroke="#2D3035"/>
+    <text x="660" y="514">3fd6777bbce08a352fdd...</text><text x="885" y="514">1</text><text x="955" y="514" fill="#7FB8CC">6,499.0</text><text x="1065" y="514" text-anchor="end">510d</text>
+    <line x1="644" y1="528" x2="1084" y2="528" stroke="#2D3035"/>
+    <text x="660" y="556">05455dfa7cd02f13d132...</text><text x="885" y="556">1</text><text x="955" y="556">5,934.6</text><text x="1065" y="556" text-anchor="end">326d</text>
+    <line x1="644" y1="570" x2="1084" y2="570" stroke="#2D3035"/>
+    <text x="660" y="598">df55c14d1476a9a3467f...</text><text x="885" y="598">1</text><text x="955" y="598">4,799.0</text><text x="1065" y="598" text-anchor="end">563d</text>
+    <line x1="644" y1="612" x2="1084" y2="612" stroke="#2D3035"/>
+    <text x="660" y="640">24bbf5fd2f2e1b359ee7...</text><text x="885" y="640">1</text><text x="955" y="640">4,690.0</text><text x="1065" y="640" text-anchor="end">546d</text>
+    <line x1="644" y1="654" x2="1084" y2="654" stroke="#2D3035"/>
+    <text x="660" y="682">e0a2412720e9ea4f26c1...</text><text x="885" y="682">1</text><text x="955" y="682">4,599.9</text><text x="1065" y="682" text-anchor="end">96d</text>
+    <line x1="644" y1="696" x2="1084" y2="696" stroke="#2D3035"/>
+    <text x="660" y="724">3d979689f636322c6241...</text><text x="885" y="724">1</text><text x="955" y="724">4,590.0</text><text x="1065" y="724" text-anchor="end">116d</text>
+  </g>
+  <text x="644" y="782" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="13">Note: Lowest recency observed at 0 days (customer 85633629...)</text>
+</svg>

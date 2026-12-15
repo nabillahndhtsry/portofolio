@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <rect width="1200" height="760" fill="#0B131E"/>
+  <rect x="44" y="44" width="1112" height="672" rx="14" fill="#0E1824" stroke="#1D2F40" stroke-width="1.5"/>
+
+  <!-- Left: Probability Profile Donut -->
+  <text x="92" y="108" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="24" font-weight="600">Probability Profile &amp; Confidence</text>
+  <text x="92" y="138" fill="#8CA0B5" font-family="Inter, sans-serif" font-size="14">Explainable risk classification framed as guidance, not diagnosis</text>
+
+  <!-- Donut Ring -->
+  <g transform="translate(320, 412)">
+    <circle r="145" fill="none" stroke="#1E3040" stroke-width="46"/>
+    <!-- Low 65.8% (~600 of 911 circumference) -->
+    <circle r="145" fill="none" stroke="#19C4A3" stroke-width="46" stroke-dasharray="600 911" transform="rotate(-90)"/>
+    <!-- Medium 31% (~282 of 911 circumference) -->
+    <circle r="145" fill="none" stroke="#F4B43A" stroke-width="46" stroke-dasharray="282 911" transform="rotate(147)"/>
+    <!-- High ~3% slice -->
+    <circle r="145" fill="none" stroke="#E06D7E" stroke-width="46" stroke-dasharray="28 911" transform="rotate(259)"/>
+    <text x="0" y="-8" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="48" font-weight="700" text-anchor="middle">66%</text>
+    <text x="0" y="24" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="15" text-anchor="middle">top probability</text>
+  </g>
+
+  <!-- Legend -->
+  <circle cx="176" cy="616" r="6" fill="#19C4A3"/><text x="192" y="621" fill="#D5E3F0" font-family="Inter, sans-serif" font-size="14">Low Risk: 65.8%</text>
+  <circle cx="338" cy="616" r="6" fill="#F4B43A"/><text x="354" y="621" fill="#D5E3F0" font-family="Inter, sans-serif" font-size="14">Medium: 31.0%</text>
+  <circle cx="496" cy="616" r="6" fill="#E06D7E"/><text x="512" y="621" fill="#D5E3F0" font-family="Inter, sans-serif" font-size="14">High: &lt;3.2%</text>
+
+  <!-- Right: Guided 4-7-8 Breathing Tutor & Protective Signals -->
+  <rect x="640" y="102" width="466" height="270" rx="12" fill="#12202E" stroke="#22374A"/>
+  <text x="674" y="148" fill="#2AD3AF" font-family="Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="1">WELLNESS TOOLKIT</text>
+  <text x="674" y="180" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="22" font-weight="600">Guided 4–7–8 Breathing Tutor</text>
+  <text x="674" y="210" fill="#9EB2C6" font-family="Inter, sans-serif" font-size="14">Inhale 4s → Hold 7s → Exhale 8s · Real-time pulse counter</text>
+
+  <circle cx="873" cy="296" r="52" fill="#132B33" stroke="#2AD3AF" stroke-width="2.5"/>
+  <circle cx="873" cy="296" r="40" fill="none" stroke="#2AD3AF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="873" y="294" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Ready</text>
+  <text x="873" y="314" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="12" text-anchor="middle">60s Cycle</text>
+
+  <rect x="640" y="400" width="466" height="252" rx="12" fill="#12202E" stroke="#22374A"/>
+  <text x="674" y="446" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="18" font-weight="600">Protective Signals Detected</text>
+  <rect x="674" y="472" width="398" height="46" rx="8" fill="#0F1B26" stroke="#1E3142"/>
+  <text x="694" y="500" fill="#2AD3AF" font-family="Inter, sans-serif" font-size="14" font-weight="600">Sleep Foundation</text>
+  <text x="1052" y="500" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="13" text-anchor="end">7.0 hrs / night</text>
+  <rect x="674" y="530" width="398" height="46" rx="8" fill="#0F1B26" stroke="#1E3142"/>
+  <text x="694" y="558" fill="#2AD3AF" font-family="Inter, sans-serif" font-size="14" font-weight="600">Regular Movement</text>
+  <text x="1052" y="558" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="13" text-anchor="end">3.5 hrs / week</text>
+  <rect x="674" y="588" width="398" height="46" rx="8" fill="#0F1B26" stroke="#1E3142"/>
+  <text x="694" y="616" fill="#2AD3AF" font-family="Inter, sans-serif" font-size="14" font-weight="600">Manageable Stress</text>
+  <text x="1052" y="616" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="13" text-anchor="end">4 / 10 Self-report</text>
+</svg>

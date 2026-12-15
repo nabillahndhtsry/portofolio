@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" fill="none">
+  <rect width="1200" height="840" fill="#121417"/>
+  <rect x="44" y="44" width="1112" height="752" fill="#181B20" stroke="#2B3038" stroke-width="1.5"/>
+
+  <!-- Header matching Streamlit E-Commerce Dashboard -->
+  <text x="84" y="106" fill="#FFFFFF" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.8">E-Commerce Public Analysis Dashboard</text>
+  <text x="84" y="140" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="16">Top Product Categories by Revenue · Olist Dataset (2016/09/04 – 2018/10/17)</text>
+  <rect x="936" y="84" width="180" height="36" fill="#23272F" stroke="#373E4A"/>
+  <text x="1026" y="107" fill="#D1D5DB" font-family="Inter, sans-serif" font-size="13" font-weight="600" text-anchor="middle">2016 – 2018 RANGE</text>
+
+  <!-- Crisp White Chart Container -->
+  <rect x="84" y="176" width="1032" height="580" fill="#FFFFFF"/>
+
+  <!-- X-axis gridlines -->
+  <g stroke="#E5E7EB" stroke-width="1">
+    <line x1="278" y1="212" x2="278" y2="692"/>
+    <line x1="408" y1="212" x2="408" y2="692"/>
+    <line x1="538" y1="212" x2="538" y2="692"/>
+    <line x1="668" y1="212" x2="668" y2="692"/>
+    <line x1="798" y1="212" x2="798" y2="692"/>
+    <line x1="928" y1="212" x2="928" y2="692"/>
+    <line x1="1058" y1="212" x2="1058" y2="692"/>
+  </g>
+  <line x1="278" y1="692" x2="1078" y2="692" stroke="#111111" stroke-width="1.5"/>
+  <line x1="278" y1="212" x2="278" y2="692" stroke="#111111" stroke-width="1.5"/>
+
+  <!-- 10 Horizontal Viridis Bars -->
+  <g font-family="Inter, sans-serif" font-size="14" fill="#1F2937" text-anchor="end">
+    <text x="262" y="246">health_beauty</text>
+    <text x="262" y="292">watches_gifts</text>
+    <text x="262" y="338">bed_bath_table</text>
+    <text x="262" y="384">sports_leisure</text>
+    <text x="262" y="430">computers_accessories</text>
+    <text x="262" y="476">furniture_decor</text>
+    <text x="262" y="522">cool_stuff</text>
+    <text x="262" y="568">housewares</text>
+    <text x="262" y="614">auto</text>
+    <text x="262" y="660">garden_tools</text>
+  </g>
+
+  <rect x="278" y="226" width="796" height="30" fill="#46265C"/>
+  <rect x="278" y="272" width="764" height="30" fill="#474472"/>
+  <rect x="278" y="318" width="664" height="30" fill="#3C5E7E"/>
+  <rect x="278" y="364" width="626" height="30" fill="#357482"/>
+  <rect x="278" y="410" width="582" height="30" fill="#2A8983"/>
+  <rect x="278" y="456" width="462" height="30" fill="#309C7B"/>
+  <rect x="278" y="502" width="404" height="30" fill="#47B16C"/>
+  <rect x="278" y="548" width="400" height="30" fill="#68C05D"/>
+  <rect x="278" y="594" width="372" height="30" fill="#8FCE4D"/>
+  <rect x="278" y="640" width="310" height="30" fill="#B5D73E"/>
+
+  <!-- Bar End Values -->
+  <g font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#374151">
+    <text x="1082" y="246">1.26M</text>
+    <text x="1050" y="292">1.21M</text>
+    <text x="950" y="338">1.05M</text>
+    <text x="912" y="384">0.99M</text>
+    <text x="868" y="430">0.92M</text>
+    <text x="748" y="476">0.73M</text>
+    <text x="690" y="522">0.64M</text>
+    <text x="686" y="568">0.64M</text>
+    <text x="658" y="614">0.59M</text>
+    <text x="596" y="660">0.49M</text>
+  </g>
+
+  <!-- X-axis Labels -->
+  <g font-family="Inter, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">
+    <text x="278" y="714">0.0</text>
+    <text x="408" y="714">0.2</text>
+    <text x="538" y="714">0.4</text>
+    <text x="668" y="714">0.6</text>
+    <text x="798" y="714">0.8</text>
+    <text x="928" y="714">1.0</text>
+    <text x="1058" y="714">1.2</text>
+  </g>
+  <text x="678" y="742" fill="#111111" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Total Revenue (× 10⁶)</text>
+</svg>

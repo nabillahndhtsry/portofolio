@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <rect width="1200" height="760" fill="#0B131E"/>
+  <rect x="44" y="44" width="1112" height="672" rx="14" fill="#0E1824" stroke="#1D2F40" stroke-width="1.5"/>
+
+  <!-- Left Radar Panel -->
+  <text x="92" y="108" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="24" font-weight="600">Wellness Factor Balance</text>
+  <text x="92" y="138" fill="#8CA0B5" font-family="Inter, sans-serif" font-size="14">Normalized view of six protective wellbeing dimensions</text>
+
+  <!-- Hexagon Grid -->
+  <g transform="translate(335, 415)" stroke="#24384B" stroke-width="1.2">
+    <polygon points="0,-180 156,-90 156,90 0,180 -156,90 -156,-90" fill="none"/>
+    <polygon points="0,-135 117,-67.5 117,67.5 0,135 -117,67.5 -117,-67.5" fill="none"/>
+    <polygon points="0,-90 78,-45 78,45 0,90 -78,45 -78,-45" fill="none"/>
+    <polygon points="0,-45 39,-22.5 39,22.5 0,45 -39,22.5 -39,-22.5" fill="none"/>
+    <line x1="0" y1="-180" x2="0" y2="180"/>
+    <line x1="-156" y1="-90" x2="156" y2="90"/>
+    <line x1="-156" y1="90" x2="156" y2="-90"/>
+    <!-- Filled Radar Polygon -->
+    <polygon points="0,-128 122,-42 82,115 -68,125 -132,34 -95,-105" fill="#2AD3AF" fill-opacity="0.18" stroke="#2AD3AF" stroke-width="3"/>
+    <circle cx="0" cy="-128" r="5" fill="#2AD3AF"/>
+    <circle cx="122" cy="-42" r="5" fill="#2AD3AF"/>
+    <circle cx="82" cy="115" r="5" fill="#2AD3AF"/>
+    <circle cx="-68" cy="125" r="5" fill="#2AD3AF"/>
+    <circle cx="-132" cy="34" r="5" fill="#2AD3AF"/>
+    <circle cx="-95" cy="-105" r="5" fill="#2AD3AF"/>
+  </g>
+  <text x="335" y="212" fill="#D2E0EE" font-family="Inter, sans-serif" font-size="14" text-anchor="middle">Mind Balance</text>
+  <text x="512" y="325" fill="#D2E0EE" font-family="Inter, sans-serif" font-size="14">Recovery</text>
+  <text x="512" y="520" fill="#D2E0EE" font-family="Inter, sans-serif" font-size="14">Low Stress</text>
+  <text x="335" y="632" fill="#D2E0EE" font-family="Inter, sans-serif" font-size="14" text-anchor="middle">Activity</text>
+  <text x="125" y="520" fill="#D2E0EE" font-family="Inter, sans-serif" font-size="14">Sleep Depth</text>
+  <text x="125" y="325" fill="#D2E0EE" font-family="Inter, sans-serif" font-size="14">Diet Quality</text>
+
+  <!-- Right Physiological Indexes Panel -->
+  <text x="640" y="108" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="24" font-weight="600">Key Physiological Indexes</text>
+  <text x="640" y="138" fill="#8CA0B5" font-family="Inter, sans-serif" font-size="14">Headline indicators derived from submitted assessment profile</text>
+
+  <rect x="640" y="186" width="466" height="142" rx="10" fill="#12202E" stroke="#22374A"/>
+  <text x="670" y="228" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="1">SLEEP RESTFULNESS</text>
+  <text x="1076" y="232" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="30" font-weight="700" text-anchor="end">61%</text>
+  <rect x="670" y="256" width="406" height="10" rx="5" fill="#1F3042"/>
+  <rect x="670" y="256" width="248" height="10" rx="5" fill="#F2B84B"/>
+  <text x="670" y="298" fill="#90A4B8" font-family="Inter, sans-serif" font-size="13">Adjusted for sleep duration and daily caffeine intake.</text>
+
+  <rect x="640" y="354" width="466" height="142" rx="10" fill="#12202E" stroke="#22374A"/>
+  <text x="670" y="396" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="1">LIFESTYLE STRAIN</text>
+  <text x="1076" y="400" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="30" font-weight="700" text-anchor="end">20%</text>
+  <rect x="670" y="424" width="406" height="10" rx="5" fill="#1F3042"/>
+  <rect x="670" y="424" width="82" height="10" rx="5" fill="#2AD3AF"/>
+  <text x="670" y="466" fill="#90A4B8" font-family="Inter, sans-serif" font-size="13">Routine stressors, habits, movement, diet, and recent context.</text>
+
+  <rect x="640" y="522" width="466" height="142" rx="10" fill="#12202E" stroke="#22374A"/>
+  <text x="670" y="564" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="1">PHYSICAL TENSION</text>
+  <text x="1076" y="568" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="30" font-weight="700" text-anchor="end">23%</text>
+  <rect x="670" y="592" width="406" height="10" rx="5" fill="#1F3042"/>
+  <rect x="670" y="592" width="94" height="10" rx="5" fill="#2AD3AF"/>
+  <text x="670" y="634" fill="#90A4B8" font-family="Inter, sans-serif" font-size="13">Combined stress, pulse, breathing, sweating, and history signal.</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" fill="none">
+  <defs>
+    <linearGradient id="mbBg" x1="0" y1="0" x2="1200" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B131E"/>
+      <stop offset="100%" stop-color="#0E1E28"/>
+    </linearGradient>
+    <radialGradient id="mbGlow" cx="65%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#1EC8A5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B131E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="780" fill="url(#mbBg)"/>
+  <rect width="1200" height="780" fill="url(#mbGlow)"/>
+
+  <!-- Sidebar -->
+  <rect x="36" y="36" width="236" height="708" fill="#101823" stroke="#1E2B3A" stroke-width="1"/>
+  <rect x="60" y="64" width="38" height="38" rx="8" fill="#18B899"/>
+  <text x="79" y="89" fill="#08141A" font-family="Inter, sans-serif" font-size="19" font-weight="700" text-anchor="middle">M</text>
+  <text x="110" y="80" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="17" font-weight="600">MindBalance</text>
+  <text x="110" y="99" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="12">Wellbeing Intelligence</text>
+
+  <rect x="52" y="132" width="204" height="36" rx="4" fill="#172A38"/>
+  <circle cx="72" cy="150" r="4" fill="#2AD3AF"/>
+  <text x="88" y="155" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="600">Home</text>
+  <text x="88" y="195" fill="#9FB1C3" font-family="Inter, sans-serif" font-size="14">Assessment</text>
+  <text x="88" y="233" fill="#9FB1C3" font-family="Inter, sans-serif" font-size="14">Insights</text>
+  <text x="88" y="271" fill="#9FB1C3" font-family="Inter, sans-serif" font-size="14">Wellness Toolkit</text>
+  <text x="88" y="309" fill="#9FB1C3" font-family="Inter, sans-serif" font-size="14">Model &amp; Data</text>
+  <text x="88" y="347" fill="#9FB1C3" font-family="Inter, sans-serif" font-size="14">About</text>
+
+  <rect x="52" y="446" width="204" height="68" fill="#13222F" stroke="#1F3648"/>
+  <circle cx="70" cy="468" r="4" fill="#2AD3AF"/>
+  <text x="82" y="472" fill="#D5F5ED" font-family="Inter, sans-serif" font-size="12" font-weight="600">AI model ready</text>
+  <text x="68" y="495" fill="#829AB0" font-family="monospace" font-size="11">mindbalance_model.keras</text>
+
+  <text x="56" y="706" fill="#6F869A" font-family="Inter, sans-serif" font-size="12">Capstone CC26-PRU471</text>
+
+  <!-- Main Hero Card -->
+  <rect x="304" y="48" width="852" height="236" rx="12" fill="#12212E" stroke="#223B4E" stroke-width="1"/>
+  <text x="348" y="96" fill="#2AD3AF" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4">CALMER DECISIONS START WITH A CLEARER PICTURE</text>
+  <text x="348" y="156" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="44" font-weight="700" letter-spacing="-1">Understand your wellbeing signals</text>
+  <text x="348" y="198" fill="#A9BCCF" font-family="Inter, sans-serif" font-size="16">MindBalance combines a structured self-reflection, a trained TensorFlow model,</text>
+  <text x="348" y="222" fill="#A9BCCF" font-family="Inter, sans-serif" font-size="16">and explainable wellness guidance in one private session.</text>
+
+  <!-- Educational Screening Banner -->
+  <rect x="304" y="312" width="852" height="106" rx="10" fill="#191D20" stroke="#3E3524" stroke-width="1"/>
+  <text x="348" y="352" fill="#F2C97D" font-family="Inter, sans-serif" font-size="15" font-weight="600">Educational screening only</text>
+  <text x="348" y="382" fill="#B5BDC4" font-family="Inter, sans-serif" font-size="14">Estimates wellbeing risk patterns from self-reported lifestyle, emotional, and physiological inputs.</text>
+
+  <!-- 4 KPI Cards matching Page 5 of MindBalance PDF -->
+  <rect x="304" y="446" width="198" height="248" rx="10" fill="#111C27" stroke="#223548"/>
+  <text x="328" y="492" fill="#2AD3AF" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="1">SURVEY RECORDS</text>
+  <text x="328" y="556" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="42" font-weight="700">11,000</text>
+  <text x="328" y="596" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="14">Anonymized survey</text>
+  <text x="328" y="616" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="14">rows for exploration</text>
+
+  <rect x="522" y="446" width="198" height="248" rx="10" fill="#111C27" stroke="#223548"/>
+  <text x="546" y="492" fill="#2AD3AF" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="1">INPUT FEATURES</text>
+  <text x="546" y="556" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="42" font-weight="700">21</text>
+  <text x="546" y="596" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="14">18 Original features</text>
+  <text x="546" y="616" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="14">+ 3 Engineered</text>
+
+  <rect x="740" y="446" width="198" height="248" rx="10" fill="#111C27" stroke="#223548"/>
+  <text x="764" y="492" fill="#F2C97D" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="1">TEST ACCURACY</text>
+  <text x="764" y="556" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="42" font-weight="700">75.7%</text>
+  <text x="764" y="596" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="14">Held-out test set</text>
+  <text x="764" y="616" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="14">WeightedCombinedLoss</text>
+
+  <rect x="958" y="446" width="198" height="248" rx="10" fill="#111C27" stroke="#223548"/>
+  <text x="982" y="492" fill="#2AD3AF" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="1">RUNTIME</text>
+  <text x="982" y="556" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="36" font-weight="700">AI Ready</text>
+  <text x="982" y="596" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="14">TensorFlow Keras</text>
+  <text x="982" y="616" fill="#8EA2B4" font-family="Inter, sans-serif" font-size="14">TensorBoard Logged</text>
+</svg>
